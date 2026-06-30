@@ -1,0 +1,377 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="dark">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Personal Portfolio of Aditya Dhanraj - Frontend Developer. Showcase of technical skills, projects, and achievements.">
+  <meta name="keywords" content="Aditya Dhanraj, Portfolio, Frontend Developer, React, Sagar Institute, HTML, CSS, JavaScript">
+  <meta name="author" content="Aditya Dhanraj">
+  
+  <title>Aditya Dhanraj | Portfolio</title>
+  
+  <!-- FontAwesome for Icons -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+  
+  <!-- Style Sheet -->
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+
+  <!-- Header Navigation -->
+  <header class="header-nav">
+    <div class="container nav-container">
+      <a href="#home" class="logo">ADITYA.D</a>
+      
+      <ul class="nav-links">
+        <li><a href="#home" class="nav-link active">Home</a></li>
+        <li><a href="#about" class="nav-link">About</a></li>
+        <li><a href="#skills" class="nav-link">Skills</a></li>
+        <li><a href="#achievements" class="nav-link">Achievements</a></li>
+        <li><a href="#contact" class="nav-link">Contact</a></li>
+      </ul>
+
+      <div class="nav-actions">
+        <button id="theme-toggle" class="theme-toggle-btn" aria-label="Toggle light/dark theme">
+          <i class="fas fa-moon moon-icon"></i>
+          <i class="fas fa-sun sun-icon"></i>
+        </button>
+        <button id="mobile-menu-btn" class="mobile-menu-btn" aria-label="Toggle navigation menu">
+          <i class="fas fa-bars"></i>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <main>
+    <!-- Hero Section -->
+    <section id="home" class="hero">
+      <div class="container hero-wrapper">
+        <div class="hero-content reveal">
+          <span class="hero-tag">Available for Internships</span>
+          <h1 class="hero-title">Hi, I'm <span>Aditya Dhanraj</span></h1>
+          <h2 style="font-size: 2rem; margin-bottom: 1.5rem; font-weight: 600; color: var(--secondary);">Frontend Developer</h2>
+          <p class="hero-desc">
+            Passionate and motivated Frontend Developer seeking an internship opportunity to apply technical and creative skills in real-world projects while gaining industry experience.
+          </p>
+          <div class="hero-actions">
+            <a href="#projects" class="btn btn-primary">
+              View Projects <i class="fas fa-arrow-right"></i>
+            </a>
+            <a href="#contact" class="btn btn-secondary">
+              Let's Connect
+            </a>
+          </div>
+        </div>
+        
+        <div class="hero-art-container reveal reveal-delay-2">
+          <div class="profile-glow-circle">
+            <div class="profile-img-frame">
+              <img src="images/WhatsApp Image 2026-06-30 at 10.27.28 AM.jpeg" alt="Aditya Dhanraj">
+            </div>
+            <!-- Floating Tech Badges -->
+            <div class="tech-badge badge-html" title="HTML5">
+              <i class="fab fa-html5"></i>
+            </div>
+            <div class="tech-badge badge-css" title="CSS3">
+              <i class="fab fa-css3-alt"></i>
+            </div>
+            <div class="tech-badge badge-js" title="JavaScript">
+              <i class="fab fa-js"></i>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- About Me Section -->
+    <section id="about">
+      <div class="container">
+        <h2 class="section-title">About <span>Me</span></h2>
+        <p class="section-subtitle">A glimpse into my background, education, and personal strengths.</p>
+        
+        <div class="about-wrapper">
+          <div class="about-img-box reveal">
+            <!-- You can change this to any image, currently using your profile photo as default: -->
+            <img src="images/career.png" alt="Aditya Dhanraj">
+          </div>
+          <div class="about-text reveal reveal-delay-2">
+            <h3>Education & Career Objective</h3>
+            <p>
+              I am currently pursuing a <strong>Bachelor of Technology (B.Tech)</strong> at the <strong>Sagar Institute of Science and Technology</strong>. I am driven by the desire to build elegant, responsive, and functional front-end interfaces that solve real-world user needs.
+            </p>
+            <p>
+              My goal is to obtain a challenging front-end developer internship where I can apply my creative coding skills, learn from experienced industry mentors, and contribute to innovative web development projects.
+            </p>
+            
+            <h3 style="margin-top: 2rem; margin-bottom: 1rem;">Core Strengths</h3>
+            <div class="about-stats" style="grid-template-columns: repeat(auto-fit, minmax(130px, 1fr)); gap: 1rem; margin-top: 0;">
+              <div class="stat-card" style="padding: 1rem;">
+                <div class="stat-num" style="font-size: 1.5rem;"><i class="fas fa-bolt"></i></div>
+                <div class="stat-label" style="font-size: 0.8rem; margin-top: 0.5rem;">Quick Learner</div>
+              </div>
+              <div class="stat-card" style="padding: 1rem;">
+                <div class="stat-num" style="font-size: 1.5rem;"><i class="fas fa-users"></i></div>
+                <div class="stat-label" style="font-size: 0.8rem; margin-top: 0.5rem;">Team Player</div>
+              </div>
+              <div class="stat-card" style="padding: 1rem;">
+                <div class="stat-num" style="font-size: 1.5rem;"><i class="fas fa-lightbulb"></i></div>
+                <div class="stat-label" style="font-size: 0.8rem; margin-top: 0.5rem;">Creative Mind</div>
+              </div>
+              <div class="stat-card" style="padding: 1rem;">
+                <div class="stat-num" style="font-size: 1.5rem;"><i class="fas fa-comments"></i></div>
+                <div class="stat-label" style="font-size: 0.8rem; margin-top: 0.5rem;">Communicator</div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Skills Section -->
+    <section id="skills">
+      <div class="container">
+        <h2 class="section-title">Technical <span>Skills</span></h2>
+        <p class="section-subtitle">The tech stack and design principles I focus on.</p>
+        
+        <div class="skills-grid">
+          <!-- Core Frontend Category -->
+          <div class="skills-category reveal">
+            <h3 class="category-title">
+              <i class="fas fa-code"></i> Core Frontend
+            </h3>
+            <div class="skills-list">
+              <div class="skill-item">
+                <div class="skill-info">
+                  <span class="skill-name">HTML5 & CSS3</span>
+                  <span class="skill-pct">90%</span>
+                </div>
+                <div class="skill-bar-bg">
+                  <div class="skill-bar-fill" data-pct="90"></div>
+                </div>
+              </div>
+              <div class="skill-item">
+                <div class="skill-info">
+                  <span class="skill-name">JavaScript</span>
+                  <span class="skill-pct">80%</span>
+                </div>
+                <div class="skill-bar-bg">
+                  <div class="skill-bar-fill" data-pct="80"></div>
+                </div>
+              </div>
+              <div class="skill-item">
+                <div class="skill-info">
+                  <span class="skill-name">React.js Basics</span>
+                  <span class="skill-pct">65%</span>
+                </div>
+                <div class="skill-bar-bg">
+                  <div class="skill-bar-fill" data-pct="65"></div>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <!-- Styling & Frameworks -->
+          <div class="skills-category reveal reveal-delay-1">
+            <h3 class="category-title">
+              <i class="fas fa-paint-brush"></i> Styling & Layout
+            </h3>
+            <div class="skills-list">
+              <div class="skill-item">
+                <div class="skill-info">
+                  <span class="skill-name">Responsive Web Design</span>
+                  <span class="skill-pct">85%</span>
+                </div>
+                <div class="skill-bar-bg">
+                  <div class="skill-bar-fill" data-pct="85"></div>
+                </div>
+              </div>
+              <div class="skill-item">
+                <div class="skill-info">
+                  <span class="skill-name">Bootstrap / Tailwind CSS</span>
+                  <span class="skill-pct">80%</span>
+                </div>
+                <div class="skill-bar-bg">
+                  <div class="skill-bar-fill" data-pct="80"></div>
+                </div>
+              </div>
+              <div class="skill-item">
+                <div class="skill-info">
+                  <span class="skill-name">UI/UX Design Basics</span>
+                  <span class="skill-pct">70%</span>
+                </div>
+                <div class="skill-bar-bg">
+                  <div class="skill-bar-fill" data-pct="70"></div>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <!-- Tools & Integration -->
+          <div class="skills-category reveal reveal-delay-2">
+            <h3 class="category-title">
+              <i class="fas fa-tools"></i> Development & DB
+            </h3>
+            <div class="skills-list">
+              <div class="skill-item">
+                <div class="skill-info">
+                  <span class="skill-name">Git & GitHub</span>
+                  <span class="skill-pct">80%</span>
+                </div>
+                <div class="skill-bar-bg">
+                  <div class="skill-bar-fill" data-pct="80"></div>
+                </div>
+              </div>
+              <div class="skill-item">
+                <div class="skill-info">
+                  <span class="skill-name">API Integration Basics</span>
+                  <span class="skill-pct">70%</span>
+                </div>
+                <div class="skill-bar-bg">
+                  <div class="skill-bar-fill" data-pct="70"></div>
+                </div>
+              </div>
+              <div class="skill-item">
+                <div class="skill-info">
+                  <span class="skill-name">DBMS Fundamentals</span>
+                  <span class="skill-pct">75%</span>
+                </div>
+                <div class="skill-bar-bg">
+                  <div class="skill-bar-fill" data-pct="75"></div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+
+    <!-- Achievements Section -->
+    <section id="achievements">
+      <div class="container">
+        <h2 class="section-title">Achievements & <span>Activities</span></h2>
+        <p class="section-subtitle">Milestones and bootcamps representing extracurricular involvement and leadership.</p>
+        
+        <div style="max-width: 800px; margin: 0 auto;" class="reveal">
+          <div class="skills-category" style="display: flex; flex-direction: column; gap: 2rem;">
+            <div style="display: flex; gap: 1.5rem; align-items: flex-start;">
+              <div class="contact-icon" style="background: rgba(var(--primary-rgb), 0.1); border-color: rgba(var(--primary-rgb), 0.2); color: var(--primary);">
+                <i class="fas fa-award"></i>
+              </div>
+              <div>
+                <h3 style="font-size: 1.25rem; margin-bottom: 0.3rem;">1st Position & 1st Runner-Up</h3>
+                <p style="color: var(--text-muted); font-size: 0.95rem;">Won multiple times in local and runway competitions representing style, creativity, and presence.</p>
+              </div>
+            </div>
+            
+            <div style="display: flex; gap: 1.5rem; align-items: flex-start;">
+              <div class="contact-icon" style="background: rgba(var(--primary-rgb), 0.1); border-color: rgba(var(--primary-rgb), 0.2); color: var(--primary);">
+                <i class="fas fa-laptop-code"></i>
+              </div>
+              <div>
+                <h3 style="font-size: 1.25rem; margin-bottom: 0.3rem;">Samadhan Nirman AICTE Bootcamp</h3>
+                <p style="color: var(--text-muted); font-size: 0.95rem;">Participated in the AICTE Innovation & Coding Bootcamp held in Kashmir, gaining intensive hands-on programming experience.</p>
+              </div>
+            </div>
+
+            <div style="display: flex; gap: 1.5rem; align-items: flex-start;">
+              <div class="contact-icon" style="background: rgba(var(--primary-rgb), 0.1); border-color: rgba(var(--primary-rgb), 0.2); color: var(--primary);">
+                <i class="fas fa-microphone-alt"></i>
+              </div>
+              <div>
+                <h3 style="font-size: 1.25rem; margin-bottom: 0.3rem;">Runway Fame - Sagar Fiesta</h3>
+                <p style="color: var(--text-muted); font-size: 0.95rem;">Participated in the Runway Fame fashion and presence showcase during the Sagar Fiesta cultural festival.</p>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section id="contact">
+      <div class="container">
+        <h2 class="section-title">Let's <span>Connect</span></h2>
+        <p class="section-subtitle">Interested in offering an internship or collaborating? Reach out anytime!</p>
+        
+        <div class="contact-wrapper">
+          <div class="contact-info reveal">
+            <div class="contact-card">
+              <div class="contact-icon">
+                <i class="fas fa-envelope"></i>
+              </div>
+              <div class="contact-details">
+                <h4>Email</h4>
+                <p><a href="mailto:adacityadhanraj9098@gmail.com">adacityadhanraj9098@gmail.com</a></p>
+              </div>
+            </div>
+            
+            <div class="contact-card">
+              <div class="contact-icon">
+                <i class="fab fa-whatsapp"></i>
+              </div>
+              <div class="contact-details">
+                <h4>WhatsApp</h4>
+                <p><a href="https://wa.me/919098268624" target="_blank" rel="noopener noreferrer">+91 90982 68624</a></p>
+              </div>
+            </div>
+
+            <div class="contact-card">
+              <div class="contact-icon">
+                <i class="fas fa-map-marker-alt"></i>
+              </div>
+              <div class="contact-details">
+                <h4>Location</h4>
+                <p>Gilakhedi, Madhya Pradesh, India</p>
+              </div>
+            </div>
+
+            <div class="contact-socials-box">
+              <h4>Follow Me</h4>
+              <div class="contact-socials">
+                <a href="https://github.com/adadityadhanraj9098-commits" target="_blank" rel="noopener noreferrer" aria-label="GitHub Profile"><i class="fab fa-github"></i></a>
+                <a href="https://www.instagram.com/adiittya_rajputt?igsh=N3htbG11dXc5ZnJn" target="_blank" rel="noopener noreferrer" aria-label="Instagram Profile"><i class="fab fa-instagram"></i></a>
+              </div>
+            </div>
+          </div>
+
+          <div class="contact-form-container reveal reveal-delay-2">
+            <form id="contact-form" action="#" method="POST" novalidate>
+              <div class="form-group">
+                <label for="form-name" class="form-label">Name</label>
+                <input type="text" id="form-name" class="form-input" placeholder="Your Name" required>
+              </div>
+              <div class="form-group">
+                <label for="form-email" class="form-label">Email Address</label>
+                <input type="email" id="form-email" class="form-input" placeholder="name@domain.com" required>
+              </div>
+              <div class="form-group">
+                <label for="form-message" class="form-label">Message</label>
+                <textarea id="form-message" class="form-input" placeholder="Tell me about your project or internship details..." required></textarea>
+              </div>
+              
+              <button type="submit" class="btn btn-primary" style="width: 100%; justify-content: center;">
+                Send Message <i class="fas fa-paper-plane" style="margin-left: 0.5rem;"></i>
+              </button>
+              
+              <div id="form-status" class="form-status"></div>
+            </form>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- Footer -->
+  <footer>
+    <div class="container footer-wrapper">
+      <a href="#home" class="footer-logo">ADITYA.D</a>
+      <p class="footer-text">&copy; 2026 Aditya Dhanraj. All rights reserved.</p>
+    </div>
+  </footer>
+
+  <!-- Script -->
+  <script src="script.js"></script>
+</body>
+</html>
